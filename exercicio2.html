@@ -1,0 +1,62 @@
+<!DOCTYPE <html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Opinião</title>
+    <style>
+        body{margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111;
+            font-family: Arial, sans-serif;}    
+        .container{background-color: #222;
+            padding: 30px;
+            border-radius: 10px;
+            width: 350px;
+            color: white;}
+            h1{text-align: center;}
+        input,
+        textarea,
+        select,
+        button{width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;}
+            textarea{resize: none;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Formulário de Opinião</h1>
+        <form>
+            <label for="nome">Nome:</label>
+            <input
+                type="text"
+                id="nome"
+                name="nome"
+                required>
+            <label for="opiniao">Sua opinião:</label>
+            <textarea
+                id="opiniao"
+                name="opiniao"
+                rows="5"
+                required>
+            </textarea>
+            <label for="avaliacao">Avaliação:</label>
+            <select id="avaliacao" name="avaliacao">
+                <option value="1">⭐ 1 estrela</option>
+                <option value="2">⭐⭐ 2 estrelas</option>
+                <option value="3">⭐⭐⭐ 3 estrelas</option>
+                <option value="4">⭐⭐⭐⭐ 4 estrelas</option>
+                <option value="5">⭐⭐⭐⭐⭐ 5 estrelas</option>
+            </select>
+            <button type="submit">
+                Enviar
+            </button>
+        </form>
+    </div>
+</body>
+</html>

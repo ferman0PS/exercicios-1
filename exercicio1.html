@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+</head>
+<body>
+    <h1>Formulário de Cadastro</h1>
+    <form>
+        <label for="nome">Nome:</label><br>
+        <input 
+            type="text" 
+            id="nome" 
+            name="nome" 
+            maxlength="30" 
+            required>
+        <br><br>
+        <label for="email">Email:</label><br>
+        <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            required>
+        <br><br>
+        <label for="senha">Senha:</label><br>
+        <input 
+            type="password" 
+            id="senha" 
+            name="senha" 
+            minlength="8" 
+            required>
+        <br><br>
+        <label for="confirmarSenha">Confirmar Senha:</label><br>
+        <input 
+            type="password" 
+            id="confirmarSenha" 
+            name="confirmarSenha" 
+            minlength="8" 
+            required>
+        <br><br>
+        <p>Tipo Sanguíneo:</p>
+        <input type="radio" id="a+" name="sangue" value="A+">
+        <label for="a+">A+</label>
+        <input type="radio" id="a-" name="sangue" value="A-">
+        <label for="a-">A-</label><br>
+        <input type="radio" id="b+" name="sangue" value="B+">
+        <label for="b+">B+</label>
+        <input type="radio" id="b-" name="sangue" value="B-">
+        <label for="b-">B-</label><br>
+        <input type="radio" id="ab+" name="sangue" value="AB+">
+        <label for="ab+">AB+</label>
+        <input type="radio" id="ab-" name="sangue" value="AB-">
+        <label for="ab-">AB-</label><br>
+        <input type="radio" id="o+" name="sangue" value="O+">
+        <label for="o+">O+</label>
+        <input type="radio" id="o-" name="sangue" value="O-">
+        <label for="o-">O-</label><br><br>
+        <input 
+            type="checkbox" 
+            id="termos" 
+            name="termos" 
+            required>
+        <label for="termos">
+            Aceito os termos de uso
+        </label>
+        <br><br>
+        <input 
+            type="checkbox" 
+            id="promocoes" 
+            name="promocoes"
+            checked>
+        <label for="promocoes">
+            Desejo receber emails de promoções
+        </label>
+        <br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+</html>

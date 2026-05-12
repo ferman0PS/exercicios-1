@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulário</h1>
+    <form>
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome">
+            <br><br>
+            <label for="endereco">Endereço:</label>
+            <input type="text" id="endereco">
+            <br><br>
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade">
+            <br><br>
+            <label for="estado">Estado:</label>
+            <select id="estado">
+                <option>Roraima</option>
+                <option>São Paulo</option>
+                <option>Rio de Janeiro</option>
+                <option>Minas Gerais</option>
+                <option>Paraná</option>
+            </select>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Dados profissionais</legend>
+            <p>Natureza do Cargo</p>
+            <input type="radio" name="cargo"> Gerência
+            <input type="radio" name="cargo"> Financeiro
+            <input type="radio" name="cargo"> Recepção
+            <input type="radio" name="cargo"> Administrativo
+            <input type="radio" name="cargo"> Jurídico
+            <br><br>
+            <p>Área de interesse</p>
+            <input type="checkbox"> Computação
+            <input type="checkbox"> Biologia
+            <input type="checkbox"> Meio Ambiente
+            <input type="checkbox"> Engenharia
+            <input type="checkbox"> História
+            <br><br>
+            <label for="curriculo">
+                Mini-currículo:
+            </label>
+            <textarea
+                id="curriculo"
+                rows="6"
+                cols="40">
+            </textarea>
+        </fieldset>
+        <br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+</html>
